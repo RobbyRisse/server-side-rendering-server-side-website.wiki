@@ -13,3 +13,17 @@ Ik was zelf niet bij de sprint review door een blessure, maar heb aan de hand va
 1. abstracte stakeholder is klanten en je maakt het dan concreter door te zeggen klant A, klant B etc
 1. Rubens invul schermen zijn goed, precies zoals het hoort (moet wel refined worden nog)
 1. je hoeft maar min. 3 SDG`s te kiezen
+
+
+## Persoonlijke Feedback van Michel
+
+Ik heb na de sprintreview nog persoonlijk contact gehad met Michel.
+Hij heeft mij feedback gegeven op mijn debriefing. 
+
+"Hoi Robby,
+
+Dank je wel voor je briefing. Alles klopt behalve jouw antwoord op "Welke diensten biedt hij aan?". Want we bieden uiteenlopende webapplicaties aan. Klanten kunnen er in principe mee maken wat ze willen. Wel kiezen we onze klanten zorgvuldig en willen we alleen organisaties helpen die goed doen.
+
+Groet,
+
+Michel"
